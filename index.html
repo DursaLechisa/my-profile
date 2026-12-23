@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dursa Lechisa | My Personal Website</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="my_photo.jpg" type="image/jpeg">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+<!-- HEADER AND NAVIGATION -->
+<header class="header">
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="Dursa Logo" class="logo-image">
+    
+
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- LANGUAGE AND COUNTRY SELECTORS (HTML only; selection does not translate the page) -->
+    <section class="preferences-bar" aria-label="Language and country preferences">
+        <div class="preferences-inner">
+            <div class="preference-item">
+                <label for="language">🌐 Choose Language </label>
+                <select id="language" name="language">
+                    <option value="om">Afaan Oromoo</option>
+                    <option value="en" selected>English</option>
+                    <option value="am">አማርኛ (Amharic)</option>
+                </select>
+            </div>
+            <div class="preference-item">
+                <label for="country">📍 Choose Country </label>
+                <select id="country" name="country">
+                    <option value="et" selected>Ethiopia</option>
+                    <option value="ke">Kenya</option>
+                    <option value="so">Somalia</option>
+                    <option value="dj">Djibouti</option>
+                    <option value="ug">Uganda</option>
+                    <option value="er">Eritrea</option>
+                    <option value="other">Other country</option>
+                </select>
+            </div>
+            <p class="preference-note">Choose your preferred language and country.</p>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- HOME / HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="welcome">WELCOME TO MY WEBSITE </p>
+
+                <h1>Hello,I'm Dursa Lechisa</h1>
+                <h2>Software Engineering Student</h2>
+                
+                <p class="hero-description">
+                    I am learning Web Designing and Programming.
+                    I enjoy creating beautiful websites and learning
+                    new technologies using HTML and CSS.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#skills" class="btn btn-primary">
+                    Explore My Skills</a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me</a>
+                </div>
+            </div>
+
+            <div class="profile-wrapper">
+                <div class="profile-border">
+                    <img
+                        src="my_photo.jpg"
+                        alt="Profile photo of Dursa Lechisa"
+                        class="profile-photo"
+                    >
+                </div>
+
+                <p class="profile-caption">Learn • Build • Grow</p>
+            </div>
+        </section>
+
+        <!-- ABOUT ME -->
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+                <p>My introduction and educational background</p>
+            </div>
+
+            <div class="about-grid">
+                <article class="about-card">
+                    <h3>Who Am I?</h3>
+
+                    <p>
+                        My name is Dursa Lechisa. I am a Software
+                        Engineering student at Bule Hora University.
+                        I am interested in web design, programming
+                        and solving problems using technology.
+                    </p>
+
+                    <p>
+                        Currently, I am developing my skills in
+                        HTML and CSS to create attractive,
+                        organized and responsive websites.
+                    </p>
+
+                    <h3>My Vision</h3>
+
+                    <p>
+                        My vision is to become a skilled software
+                        engineer and use technology to solve
+                        real-world problems.
+                    </p>
+
+                    <p class="signature">Dursa Lechisa</p>
+                </article>
+
+                <article class="details-card">
+                    <h3>Personal Information</h3>
+
+                    <div class="detail-row">
+                        <span>👨‍🎓 Department</span>
+                        <strong>Software Engineering</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>📚 Year</span>
+                        <strong>3rd Year</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>📅 Academic Year</span>
+                        <strong>2019 E.C.</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>🏛️ University</span>
+                        <strong>Bule Hora University</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>📍 Location</span>
+                        <strong>Ethiopia</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section skills-section" id="skills">
+            <div class="section-heading">
+                <p class="section-label">WHAT I AM LEARNING</p>
+                <h2>My Skills</h2>
+                <p>Technologies I am studying and practising</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <div class="skill-icon html-icon">i</div>
+                    <h3>HTML</h3>
+                    <p>
+                        Organizing website content with headings,
+                        paragraphs, links, images and tables.
+                    </p>
+
+                    <div class="progress-track">
+                        <div class="progress html-progress"></div>
+                    </div>
+                    <span class="skill-note">Structure</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon css-icon">3</div>
+                    <h3>CSS</h3>
+                    <p>
+                        Designing colours, backgrounds, layouts,
+                        fonts, borders and responsive pages.
+                    </p>
+
+                    <div class="progress-track">
+                        <div class="progress css-progress"></div>
+                    </div>
+                    <span class="skill-note">Design</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon js-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>
+                        A technology I plan to learn for adding
+                        interactivity to websites.
+                    </p>
+
+                    <div class="progress-track">
+                        <div class="progress js-progress"></div>
+                    </div>
+                    <span class="skill-note">Future learning</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon git-icon">G</div>
+                    <h3>Git & GitHub</h3>
+                    <p>
+                        Tools I plan to use for version control,
+                        collaboration and sharing projects.
+                    </p>
+
+                    <div class="progress-track">
+                        <div class="progress git-progress"></div>
+                    </div>
+                    <span class="skill-note">Future practice</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- COURSES AND HTML TABLE -->
+        <section class="section courses-section" id="courses">
+            <div class="section-heading">
+                <p class="section-label">MY LEARNING JOURNEY</p>
+                <h2>My Courses</h2>
+                <p>My web development learning plan</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <caption>Web Designing and Programming</caption>
+
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Course</th>
+                            <th>Purpose</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>HTML</td>
+                            <td>Website structure</td>
+                            <td><span class="status">Learning</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>CSS</td>
+                            <td>Website design</td>
+                            <td><span class="status">Learning</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>JavaScript</td>
+                            <td>Website interaction</td>
+                            <td><span class="status upcoming">Planned</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td colspan="2">
+                                Git, GitHub and future web technologies</td>
+                            <td><span class="status upcoming">Planned</span></td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">
+                                Learning step by step, from basics to advanced.
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="learning-goals">
+                <h3>My Learning Goals</h3>
+
+                <ul class="goal-list">
+                    <li>Understand HTML document structure.</li>
+                    <li>Design pages using CSS selectors and classes.</li>
+                    <li>Create tables, links, images and forms.</li>
+                    <li>Build websites that work on mobile and desktop.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- VIDEO AND AUDIO -->
+        <section class="section media-section" id="media">
+            <div class="section-heading">
+                <p class="section-label">WATCH • LISTEN • LEARN</p>
+                <h2>My Video & Audio</h2>
+                <p>Share a video and audio that introduce you or your work.</p>
+            </div>
+
+            <div class="media-grid">
+                <article class="media-card">
+                    <div class="media-icon">▶</div>
+                    <h3>My Video</h3>
+                    <p>Add your own video file to this section.</p>
+                    <video controls preload="metadata" poster="my_video.mp4">
+                        <source src="my_video.mp4" type="video/mp4">
+                        Your browser does not support HTML video.
+                    </video>
+                    <p class="media-help">Video file name: <strong>my_video.mp4</strong></p>
+                </article>
+
+                <article class="media-card">
+                    <div class="media-icon">♫</div>
+                    <h3>My Audio</h3>
+                    <p>Play a voice recording, speech, or audio you own.</p>
+                    <audio controls preload="metadata">
+                        <source src="my_audio.mp3" type="audio/mpeg">
+                        Your browser does not support HTML audio.
+                    </audio>
+                    <p class="media-help">Audio file name: <strong>my_audio.mp3</strong></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="section-label">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+                <p>I welcome questions, ideas and learning opportunities.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+
+                    <p>
+                        You can contact me through email or visit
+                        my social media profiles.
+                    </p>
+
+                    <p>
+                        ✉️
+                        <a href="mailto:your-email@example.com">
+                            Send Me an Email
+                        </a>
+                    </p>
+
+                    <p>📍 Ethiopia</p>
+
+                    <h3>My Interests</h3>
+
+                    <ol class="interest-list">
+                        <li>Web Designing</li>
+                        <li>Software Engineering</li>
+                        <li>Technology and Innovation</li>
+                    </ol>
+                </div>
+
+                <form class="contact-form"
+                      action="mailto:your-email@example.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="Name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                    <label for="email">Your Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="Email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="Subject"
+                        placeholder="Message subject"
+                        required
+                    >
+
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="Message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message →
+                    </button>
+
+                    <p class="form-note">
+                        This is a basic HTML email form, not a server-based
+                        message system.
+                    </p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 Dursa Lechisa. All rights reserved.
+        </p>
+
+        <p>Designed with HTML & CSS 💙 | Learn • Build • Grow</p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+</body>
+</html>
